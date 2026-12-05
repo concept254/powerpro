@@ -1,0 +1,29 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+/auth.json
+
+# Local database and dumps
+/database/*.sqlite
+/database/*.sqlite-journal
+*.sql
+
+# Laravel runtime (the storage and cache folders keep their own .gitignore files)
+/storage/*.key
+/public/hot
+/public/storage
+.phpunit.result.cache
+/.phpunit.cache
+*.log
+
+# Archives, editors and operating systems
+*.zip
+/.idea
+/.vscode
+.DS_Store
+Thumbs.db
