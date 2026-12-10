@@ -80,6 +80,8 @@ class DatabaseSeeder extends Seeder
                 'image' => "images/products/{$art}.svg", 'published_at' => now()->subDays($i * 9 + 1), 'is_published' => true,
             ]);
         }
+
+        $this->call(HeavyEquipmentSeeder::class);
     }
 
     private function admin(): void

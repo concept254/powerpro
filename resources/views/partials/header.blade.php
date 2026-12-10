@@ -1,5 +1,5 @@
 @php
-    $nav = ['home' => 'Home', 'shop.index' => 'Machines', 'about' => 'About', 'news.index' => 'News', 'faq' => 'FAQs', 'contact' => 'Contact'];
+    $nav = ['home' => 'Home', 'shop.index' => 'Machines', 'about' => 'About', 'financing' => 'Financing', 'news.index' => 'News', 'faq' => 'FAQs', 'contact' => 'Contact'];
     $cartCount = \App\Support\Cart::count();
 @endphp
 <div class="hidden bg-ink-900 text-xs text-slate-300 md:block">

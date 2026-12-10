@@ -25,6 +25,7 @@ return [
     'home_categories' => '1', 'categories_title' => 'Shop by category',
     'home_featured' => '1', 'featured_title' => 'Featured machines',
     'home_cta' => '1', 'cta_title' => 'Not sure which machine you need?', 'cta_text' => 'Tell us what you are powering, pumping or compacting and we will recommend options and send a written quote.',
+    'home_financing' => '1', 'financing_title' => 'Finance your next machine', 'financing_text' => 'Spread the cost of an excavator, tractor or loader with instalment sale or lease finance. Estimate your monthly instalment in seconds.',
     'home_news' => '1', 'home_faqs' => '1', 'home_clients' => '1', 'clients_title' => 'Our clients',
     'home_newsletter' => '1', 'newsletter_title' => 'Stock arrivals and specials', 'newsletter_text' => 'Subscribe for new stock, price updates and practical equipment advice.',
 

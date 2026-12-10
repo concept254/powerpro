@@ -40,6 +40,11 @@ class SiteController extends Controller
         return view('site.faq', ['page' => $this->page('faq', 'FAQs'), 'faqs' => Faq::active()->get()]);
     }
 
+    public function financing()
+    {
+        return view('site.financing', ['page' => $this->page('financing', 'Heavy equipment financing'), 'faqs' => Faq::active()->where(fn ($q) => $q->where('question', 'like', '%financ%')->orWhere('question', 'like', '%balloon%')->orWhere('question', 'like', '%deposit%'))->get()]);
+    }
+
     public function contact()
     {
         return view('site.contact', ['page' => $this->page('contact', 'Contact us')]);

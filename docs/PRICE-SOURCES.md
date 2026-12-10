@@ -17,3 +17,13 @@ Notes:
 - Some listings were on special or out of stock when checked.
 - Every product is seeded with quantity 0 and "Available on order". Enter real stock under Admin > Stock.
 - No supplier photos or descriptions were copied. The images are original illustrations; upload your own photos.
+
+## Heavy equipment seed (HeavyEquipmentSeeder, 10 December 2026)
+
+Prices are market references, not PowerPro selling prices. Confirm before relying on them. "Price on request" means no public price was found (Caterpillar, JCB, Komatsu, Sany, Kubota and New Holland are sold through dealers).
+
+- Massey Ferguson and John Deere tractors: Barloworld Equipment SA recommended retail prices incl. VAT, effective 15 June 2026 (published on agfacts.co.za).
+- Sino Plant (TLB, mini excavator, telehandler, forklift, site dumper, roller, hammer, spreader, slasher): South African online listings, incl. VAT.
+- Mega Farm plows, harrow and sprayer: Mega Tractor Ets (Knysna) price list. The 2 disc plow had no listed price.
+- Specifications for Caterpillar, JCB and Komatsu: manufacturer published figures. Sany SY215C: manufacturer figures.
+- Financing copy is general guidance. No lender partnership is claimed. Confirm what finance help PowerPro offers before going live.

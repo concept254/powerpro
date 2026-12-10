@@ -32,6 +32,7 @@ class SettingFields
                 'home_categories' => ['Show categories', 'checkbox'], 'categories_title' => ['Categories heading', 'text'],
                 'home_featured' => ['Show featured products', 'checkbox'], 'featured_title' => ['Featured heading', 'text'],
                 'home_cta' => ['Show quote banner', 'checkbox'], 'cta_title' => ['Banner heading', 'text'], 'cta_text' => ['Banner text', 'textarea'],
+                'home_financing' => ['Show financing band', 'checkbox'], 'financing_title' => ['Financing heading', 'text'], 'financing_text' => ['Financing text', 'textarea'],
                 'home_news' => ['Show news', 'checkbox'], 'home_faqs' => ['Show FAQs', 'checkbox'], 'home_clients' => ['Show client carousel', 'checkbox'],
                 'clients_title' => ['Client carousel heading', 'text'],
                 'home_newsletter' => ['Show newsletter sign-up', 'checkbox'], 'newsletter_title' => ['Newsletter heading', 'text'], 'newsletter_text' => ['Newsletter text', 'textarea'],

@@ -48,6 +48,21 @@
 </section>
 
 @if (count($team))
+<section class="section">
+    <div class="wrap">
+        <div class="card flex flex-col items-start justify-between gap-5 p-6 sm:p-8 lg:flex-row lg:items-center">
+            <div class="max-w-2xl">
+                <h2 class="text-xl font-bold">Heavy equipment financing</h2>
+                <p class="mt-2 text-slate-600">Buying an excavator, loader or tractor? Instalment sale and lease finance spreads the cost over the months the machine earns. Read how it works and estimate your monthly instalment.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <a href="{{ route('financing') }}" class="btn btn-primary">Read about financing</a>
+                <a href="{{ whatsapp_url('Hi PowerPro Machines, I would like to ask about equipment finance.') }}" target="_blank" rel="noopener" class="btn btn-wa">{!! icon('whatsapp', 'h-4 w-4') !!} WhatsApp us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
 <section class="section bg-white" id="team">
     <div class="wrap">
         <h2 class="section-title">Our team</h2>

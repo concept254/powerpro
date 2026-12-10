@@ -111,6 +111,21 @@
 </section>
 @endif
 
+@if (setting('home_financing', '1') === '1')
+<section class="bg-brand-500 text-ink-900">
+    <div class="wrap flex flex-col items-start justify-between gap-6 py-10 lg:flex-row lg:items-center">
+        <div class="max-w-2xl">
+            <h2 class="text-2xl font-bold">{{ setting('financing_title', 'Finance your next machine') }}</h2>
+            <p class="mt-2">{{ setting('financing_text') }}</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+            <a href="{{ route('financing') }}" class="btn bg-ink-900 text-white hover:bg-ink-800">Read more about financing</a>
+            <a href="{{ whatsapp_url('Hi PowerPro Machines, I would like to ask about equipment finance.') }}" target="_blank" rel="noopener" class="btn btn-wa">{!! icon('whatsapp', 'h-4 w-4') !!} WhatsApp us</a>
+        </div>
+    </div>
+</section>
+@endif
+
 @if (setting('home_cta') === '1')
 <section class="bg-ink-800 text-white">
     <div class="wrap flex flex-col items-start justify-between gap-6 py-12 lg:flex-row lg:items-center">
