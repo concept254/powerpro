@@ -37,6 +37,8 @@
     .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-transparent px-4 py-2.5 text-sm font-bold whitespace-nowrap transition; }
     .btn-primary { @apply bg-brand-500 text-ink-900 hover:bg-brand-400; }
     .btn-dark { @apply bg-ink-900 text-white hover:bg-ink-800; }
+    .page-link { @apply inline-flex h-10 min-w-10 items-center justify-center rounded-lg border border-slate-300 bg-white px-3 text-sm font-semibold text-ink-900 hover:bg-slate-100; }
+    .page-link-active { @apply border-ink-900 bg-ink-900 text-white hover:bg-ink-900; }
     .btn-light { @apply border-slate-300 bg-white text-ink-900 hover:bg-slate-100; }
     .btn-outline { @apply border-white/50 text-white hover:bg-white/10; }
     .btn-wa { @apply bg-[#157a43] text-white hover:bg-[#116637]; }
